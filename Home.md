@@ -1,3 +1,1 @@
-Welcome to the strip wiki!
-
-TO BE ADDED SOON.
+See [README.md](/README:md)
